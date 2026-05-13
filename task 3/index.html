@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHut | The Ultimate Student Platform</title>
+    <meta name="description" content="A modern student platform for notes sharing, smart quizzes, coding practice, and placement prep.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <span>Study<span class="text-primary">Hut</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline nav-login">Log In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-up">
+                    <div class="tag">🎓 Trusted by 50,000+ Students</div>
+                    <h1>Elevate Your <span class="gradient-text">Learning</span> Journey</h1>
+                    <p>The all-in-one platform for modern students. Create practice quizzes, share notes, practice coding, and prepare for placements in one unified workspace.</p>
+                    <div class="hero-btns">
+                        <a href="#features" class="btn btn-primary btn-large">Start Learning Free <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-secondary btn-large">Watch Demo <i class="fa-regular fa-circle-play"></i></a>
+                    </div>
+                    <div class="trusted-by">
+                        <p>Join students from top universities</p>
+                        <div class="uni-logos">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <i class="fa-solid fa-university"></i>
+                            <i class="fa-solid fa-school"></i>
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual fade-left">
+                    <div class="glass-panel main-panel">
+                        <div class="panel-header">
+                            <div class="mac-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="panel-title">Smart Quiz Generator</div>
+                        </div>
+                        <div class="panel-body">
+                            <div class="bot-chat">
+                                <div class="msg bot"><i class="fa-solid fa-lightbulb"></i> Loading Data Structures quiz...</div>
+                                <div class="quiz-card">
+                                    <p>Q1: What is the time complexity of searching in a balanced BST?</p>
+                                    <button class="quiz-opt">A) O(1)</button>
+                                    <button class="quiz-opt correct">B) O(log n) <i class="fa-solid fa-check"></i></button>
+                                    <button class="quiz-opt">C) O(n)</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <i class="fa-solid fa-code"></i> 10k+ Problems
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-users"></i> Study Groups
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Platform -->
+        <section id="about" class="section bg-alt">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-visual fade-right">
+                        <div class="stats-grid">
+                            <div class="stat-card glass-card">
+                                <h3>2M+</h3>
+                                <p>Notes Shared</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h3>500k+</h3>
+                                <p>Quizzes Taken</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h3>95%</h3>
+                                <p>Placement Rate</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h3>24/7</h3>
+                                <p>Resources</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content fade-left">
+                        <div class="section-title text-left">
+                            <h2>About <span class="gradient-text">StudyHut</span></h2>
+                            <p>We built StudyHut to democratize access to top-tier educational tools.</p>
+                        </div>
+                        <p class="about-text">Traditional learning is fragmented. Students waste countless hours switching between different apps for notes, coding, and test prep. We bring everything into one intuitive, centralized workspace.</p>
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-circle-check text-primary"></i> Personalized learning paths tailored to your pace</li>
+                            <li><i class="fa-solid fa-circle-check text-primary"></i> Collaborative environments to study with peers</li>
+                            <li><i class="fa-solid fa-circle-check text-primary"></i> Industry-aligned curriculum for placement success</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/Services -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-title text-center fade-up">
+                    <h2>Everything You Need to <span class="gradient-text">Succeed</span></h2>
+                    <p>Powerful tools designed specifically for the modern student workflow.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.1s">
+                        <div class="icon-box bg-purple"><i class="fa-solid fa-file-lines"></i></div>
+                        <h3>Notes Sharing</h3>
+                        <p>Upload, organize, and share your notes. Our smart tools automatically highlight key concepts and create summaries.</p>
+                    </div>
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.2s">
+                        <div class="icon-box bg-blue"><i class="fa-solid fa-list-check"></i></div>
+                        <h3>Smart Quiz Generator</h3>
+                        <p>Turn any PDF or note into an interactive quiz instantly. Test your knowledge and identify weak spots.</p>
+                    </div>
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.3s">
+                        <div class="icon-box bg-green"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Interactive Coding</h3>
+                        <p>Built-in IDE with support for 20+ languages. Practice DSA with helpful hints when you get stuck.</p>
+                    </div>
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.4s">
+                        <div class="icon-box bg-orange"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Virtual Study Groups</h3>
+                        <p>Create or join study rooms. Video chat, screen share, and collaborate on whiteboards in real-time.</p>
+                    </div>
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.5s">
+                        <div class="icon-box bg-pink"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>Placement Prep</h3>
+                        <p>Automated mock interviews, resume reviews, and company-specific question banks.</p>
+                    </div>
+                    <div class="feature-card glass-card fade-up" style="animation-delay: 0.6s">
+                        <div class="icon-box bg-teal"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Progress Tracking</h3>
+                        <p>Detailed analytics on your study habits, skill growth, and readiness for upcoming exams.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section bg-alt">
+            <div class="container">
+                <div class="section-title text-center fade-up">
+                    <h2>Loved by <span class="gradient-text">Students</span></h2>
+                    <p>Don't just take our word for it. Hear from our community.</p>
+                </div>
+                
+                <div class="testimonials-slider fade-up">
+                    <div class="testimonial-card glass-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="quote">"The smart quiz generator saved me during finals. It took my messy lecture notes and turned them into exactly what I needed to study."</p>
+                        <div class="user-info">
+                            <div class="avatar bg-purple">SJ</div>
+                            <div>
+                                <h4>Sarah Jenkins</h4>
+                                <span>Computer Science, MIT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="quote">"The placement prep feature is incredible. The mock interviews feel so realistic, and I landed my dream internship because of it."</p>
+                        <div class="user-info">
+                            <div class="avatar bg-blue">RM</div>
+                            <div>
+                                <h4>Rahul Mehta</h4>
+                                <span>Software Engineering, Stanford</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="quote">"Finally, a platform that puts everything in one place. I use the coding environment daily and the study groups make remote learning fun."</p>
+                        <div class="user-info">
+                            <div class="avatar bg-green">EC</div>
+                            <div>
+                                <h4>Emily Chen</h4>
+                                <span>Data Science, NYU</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="section">
+            <div class="container">
+                <div class="section-title text-center fade-up">
+                    <h2>Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+                    <p>Start for free, upgrade when you need more features.</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <!-- Basic -->
+                    <div class="pricing-card glass-card fade-up">
+                        <div class="plan-name">Basic</div>
+                        <div class="plan-price">$0<span>/mo</span></div>
+                        <p class="plan-desc">Perfect for casual learners.</p>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Basic notes sharing</li>
+                            <li><i class="fa-solid fa-check"></i> 5 Quizzes per month</li>
+                            <li><i class="fa-solid fa-check"></i> Standard coding practice</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Advanced placement prep</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Mock Interviews</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline w-100">Get Started</a>
+                    </div>
+                    
+                    <!-- Pro -->
+                    <div class="pricing-card glass-card popular fade-up" style="animation-delay: 0.1s">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="plan-name">Pro Student</div>
+                        <div class="plan-price">$9.99<span>/mo</span></div>
+                        <p class="plan-desc">Everything you need to ace exams.</p>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Unlimited notes & summaries</li>
+                            <li><i class="fa-solid fa-check"></i> Unlimited Quizzes</li>
+                            <li><i class="fa-solid fa-check"></i> Premium coding workspace</li>
+                            <li><i class="fa-solid fa-check"></i> Company-specific question banks</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> 1-on-1 Mentorship</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Upgrade to Pro</a>
+                    </div>
+
+                    <!-- Enterprise/Campus -->
+                    <div class="pricing-card glass-card fade-up" style="animation-delay: 0.2s">
+                        <div class="plan-name">Campus</div>
+                        <div class="plan-price">Custom</div>
+                        <p class="plan-desc">For universities & institutions.</p>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> All Pro Features included</li>
+                            <li><i class="fa-solid fa-check"></i> Unlimited Mock Interviews</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated account manager</li>
+                            <li><i class="fa-solid fa-check"></i> Custom curriculum integration</li>
+                            <li><i class="fa-solid fa-check"></i> Analytics dashboard for admins</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline w-100">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section bg-alt">
+            <div class="container">
+                <div class="section-title text-center fade-up">
+                    <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+                    <p>Got questions? We've got answers.</p>
+                </div>
+                
+                <div class="faq-container fade-up">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How does the Quiz Generator work?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Simply upload your lecture notes (PDF, Word, or text) or paste a link. Our system analyzes the content, identifies key concepts, and generates multiple-choice, fill-in-the-blank, and short-answer questions tailored to your material.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I use the coding platform for my assignments?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Our built-in IDE supports over 20 programming languages. You can write, test, and save your code directly on the platform.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is the Basic plan really free forever?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. The Basic plan gives you access to essential features like notes sharing and standard coding practice at no cost. You only pay if you need unlimited quizzes and premium placement prep.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How accurate are the Mock Interviews?</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our mock interviews are based on thousands of real interview transcripts from top tech companies. The system evaluates your technical answers, communication skills, and problem-solving approach to provide detailed feedback.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrapper glass-card fade-up">
+                    <div class="contact-info">
+                        <h2>Get in <span class="gradient-text">Touch</span></h2>
+                        <p>Have questions about plans, features, or anything else? Our team is here to help.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>support@studyhut.com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>HQ Location</h4>
+                                    <p>Boston, MA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label>First Name</label>
+                                    <input type="text" required placeholder="John">
+                                </div>
+                                <div class="input-group">
+                                    <label>Last Name</label>
+                                    <input type="text" required placeholder="Doe">
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label>Email Address</label>
+                                <input type="email" required placeholder="john@university.edu">
+                            </div>
+                            <div class="input-group">
+                                <label>Message</label>
+                                <textarea rows="4" required placeholder="How can we help you?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo">
+                        <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <span>Study<span class="text-primary">Hut</span></span>
+                    </a>
+                    <p>Empowering the next generation of students with intuitive learning tools.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Quiz Tools</a></li>
+                        <li><a href="#">Coding IDE</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Student Guides</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 StudyHut by Aakarsh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
